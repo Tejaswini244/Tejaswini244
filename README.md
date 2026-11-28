@@ -20,7 +20,9 @@
 - Developed a basic restaurant website.
 - Displays restaurant details and menu items.
 - Focused on simple webpage design.
-
+- Live Website: https://tejaswini244.github.io/Restaurant-Website/
+- GitHub Repository: https://github.com/Tejaswini244/Restaurant-Website
+- 
 ## 📚 Certifications
 - NPTEL – Introduction to Internet of Things (IoT)
 
